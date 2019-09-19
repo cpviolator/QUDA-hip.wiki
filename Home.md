@@ -2,4 +2,4 @@
 
 ## Current topics
 
-* [[List of unsupported CUDA identifiers]]
+* [[List of unsupported CUDA identifiers in HIP]]
