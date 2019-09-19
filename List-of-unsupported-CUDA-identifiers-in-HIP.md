@@ -1,4 +1,4 @@
-This is the current list of CUDA identifiers in QUDA that is not supported using the `hip/1.5-cuda9` and `cuda/9.2.148` on SUMMIT login nodes
+This is the current list of CUDA identifiers in QUDA that is not supported using the `hip/1.5-cuda10` and `cuda/10.1.168` on SUMMIT login nodes
 
 | Identifier | Type | Description | 
 | -----| ----- | --- |
@@ -12,4 +12,3 @@ This is the current list of CUDA identifiers in QUDA that is not supported using
 | cublas<t>getrfBatched() | BLAS-like Extension | [link](https://docs.nvidia.com/cuda/cublas/index.html#cublas-lt-t-gt-getrfbatched) |
 | cublas<t>getriBatched() | BLAS-like Extension | [link](https://docs.nvidia.com/cuda/cublas/index.html#cublas-lt-t-gt-getrfbatched) |
 | cudaMemoryType | Enum | [link](https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html#group__CUDART__TYPES_1g13de56a8fe75569530ecc3a3106e9b6d) |
-
