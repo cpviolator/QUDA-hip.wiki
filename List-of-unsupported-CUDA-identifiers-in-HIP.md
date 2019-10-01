@@ -12,3 +12,4 @@ This is the current list of CUDA identifiers in QUDA that is not supported using
 | cublas<t>getrfBatched() | BLAS-like Extension | [link](https://docs.nvidia.com/cuda/cublas/index.html#cublas-lt-t-gt-getrfbatched) |
 | cublas<t>getriBatched() | BLAS-like Extension | [link](https://docs.nvidia.com/cuda/cublas/index.html#cublas-lt-t-gt-getrfbatched) |
 | cudaMemoryType | Enum | [link](https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html#group__CUDART__TYPES_1g13de56a8fe75569530ecc3a3106e9b6d) |
+| cudaFuncAttributeMaxDynamicSharedMemorySize | Enum | [link](https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html#group__CUDART__TYPES_1ggc6c537b33d22c871a103f0fda8ac8bbe9d5a5aea324596d0e686f7c416f71c26) |
